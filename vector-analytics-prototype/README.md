@@ -4,7 +4,9 @@
 
 ## Как открыть
 
-Всё решение — один файл [`index.html`](index.html).
+**Открыть онлайн:** https://polinadukso.github.io/vector-test-assignment/vector-analytics-prototype/
+
+Офлайн: всё решение — один файл [`index.html`](index.html).
 
 1. Откройте `index.html` и нажмите **Download raw file**.
 2. Откройте скачанный файл в браузере (Chrome, Edge, Firefox, Safari).
